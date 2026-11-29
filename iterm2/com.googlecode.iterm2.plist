@@ -808,71 +808,6 @@
 					<key>Version</key>
 					<integer>2</integer>
 				</dict>
-				<key>0x45-0x120000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[19;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
-				<key>0x46-0x120000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[17;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
-				<key>0x48-0x120000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[18;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
-				<key>0x4f-0x120000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[23;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
-				<key>0x50-0x120000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[21;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
 				<key>0x5a-0x120000</key>
 				<dict>
 					<key>Action</key>
@@ -899,7 +834,7 @@
 					<key>Version</key>
 					<integer>2</integer>
 				</dict>
-				<key>0x62-0x100000</key>
+				<key>0x63-0x100000</key>
 				<dict>
 					<key>Action</key>
 					<integer>10</integer>
@@ -908,20 +843,7 @@
 					<key>Escaping</key>
 					<integer>1</integer>
 					<key>Text</key>
-					<string>[20;7~</string>
-					<key>Version</key>
-					<integer>2</integer>
-				</dict>
-				<key>0x70-0x100000</key>
-				<dict>
-					<key>Action</key>
-					<integer>10</integer>
-					<key>Apply Mode</key>
-					<integer>0</integer>
-					<key>Escaping</key>
-					<integer>1</integer>
-					<key>Text</key>
-					<string>[15;7~</string>
+					<string>[21;6~</string>
 					<key>Version</key>
 					<integer>2</integer>
 				</dict>
