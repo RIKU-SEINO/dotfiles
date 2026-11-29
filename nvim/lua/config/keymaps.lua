@@ -1,3 +1,8 @@
 require("config.vscode_keys").setup()
 require("config.vscode_selection").setup()
+vim.keymap.set("n", "<leader><Left>", "<cmd>BufferLineCyclePrev<cr>", { desc = "Prev Buffer" })
+vim.keymap.set("n", "<leader><Right>", "<cmd>BufferLineCycleNext<cr>", { desc = "Next Buffer" })
+vim.keymap.set("n", "<leader>ba", function()
+  Snacks.bufdelete.all()
+end, { desc = "Delete All Buffers" })
 require("config.indent_selection").setup()
