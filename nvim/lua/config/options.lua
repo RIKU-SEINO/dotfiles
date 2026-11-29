@@ -8,3 +8,9 @@ vim.opt.whichwrap = "b,s,<,>,[,]" -- 行頭・行末の左右矢印で前後の�
 vim.opt.relativenumber = false
 
 vim.opt.mousescroll = "ver:4,hor:6"
+
+vim.g.lazyvim_ruby_formatter = "none"
+vim.g.lazyvim_prettier_needs_config = true
+
+-- cjk: 日本語を綴り間違いにしない
+vim.opt.spelllang = { "en", "cjk" }

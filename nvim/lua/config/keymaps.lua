@@ -1,5 +1,6 @@
 require("config.vscode_keys").setup()
 require("config.vscode_selection").setup()
+require("config.smart_jump").setup()
 vim.keymap.set("n", "<leader><Left>", "<cmd>BufferLineCyclePrev<cr>", { desc = "Prev Buffer" })
 vim.keymap.set("n", "<leader><Right>", "<cmd>BufferLineCycleNext<cr>", { desc = "Next Buffer" })
 vim.keymap.set("n", "<leader>ba", function()
