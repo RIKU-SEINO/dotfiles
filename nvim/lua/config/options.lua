@@ -1,0 +1,4 @@
+vim.opt.keymodel = { "startsel", "stopsel" } -- Shift+矢印で選択開始、矢印のみで解除
+vim.opt.selectmode = { "mouse", "key" } -- マウスや Shift で選択して入力すると置き換わる
+vim.opt.selection = "exclusive" -- 文字と文字の間を境目にして選択する
+vim.opt.whichwrap = "b,s,<,>,[,]" -- 行頭・行末の左右矢印で前後の行へ移る
